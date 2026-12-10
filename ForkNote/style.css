@@ -1,4 +1,11 @@
 body {
-  background-color: #4A0E1A;
+  background-color: #4a0e0e;
   color: #F6EFE2;
+}
+
+h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 72px;
+  font-weight: 500;
+  line-height: 0.95;
 }
